@@ -7,7 +7,8 @@
 ## 在线访问
 
 https://LieOBS7.github.io/github-vitepress/
-srytmain.cc.cd
+
+https://srytmain.cc.cd
 
 ## 技术栈
 
