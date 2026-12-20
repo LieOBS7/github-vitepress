@@ -1,4 +1,0 @@
-:root {
-  --vp-nav-bg-color: color-mix(in srgb, var(--vp-c-bg) 65%, transparent);
-  --vp-nav-backdrop-filter: saturate(180%) blur(8px);
-}
