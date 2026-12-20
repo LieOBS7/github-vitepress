@@ -1,7 +1,4 @@
 :root {
-  --vp-c-brand-1: #646cff;
-  --vp-c-brand-2: #747bff;
-  /* 毛玻璃导航栏 */
   --vp-nav-bg-color: color-mix(in srgb, var(--vp-c-bg) 65%, transparent);
   --vp-nav-backdrop-filter: saturate(180%) blur(8px);
 }
