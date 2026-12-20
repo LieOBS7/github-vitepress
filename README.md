@@ -8,7 +8,7 @@
 
 https://LieOBS7.github.io/github-vitepress/
 
-https://srytmain.cc.cd
+https://docs.srytmain.cc.cd
 
 ## 技术栈
 
